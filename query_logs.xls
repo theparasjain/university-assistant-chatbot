@@ -1,0 +1,5 @@
+Query,Status,Confidence Score,Time
+what percentage is required to take admission ,Unanswered,0.0,2026-02-26 21:54:06.159755
+is there any fests that happen ,Unanswered,0.0,2026-02-26 21:54:16.763695
+What courses are offered?,Answered,1.0,2026-02-26 21:54:20.121656
+What documents are required for admission?,Answered,1.0,2026-02-26 21:54:25.201935
